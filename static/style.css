@@ -1,0 +1,10 @@
+body {
+  background: linear-gradient(180deg, #f7f9fc, #ffffff);
+}
+.task-done {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+.due-soon {
+  border-left: 4px solid #ff6b6b;
+}
